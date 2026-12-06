@@ -15,7 +15,7 @@
     "namespace": "musicLiteratureDanceAndFashion"
   },
   "dependencies": {
-    "@museumwnf/sharinghistory-music-literature-dance-and-fashion-data": "^1.0.12",
+    "@museumwnf/sharinghistory-music-literature-dance-and-fashion-data": "^1.0.13",
     "@museumwnf/viewer-core": "^2.29.0",
     "@museumwnf/viewer-i18n": "^7.0.0",
     "@museumwnf/viewer-layout": "^3.90.0",
